@@ -40,6 +40,10 @@ OAuth 2.1 with PKCE. Clients register themselves (dynamic client registration or
 
 The manifests contain no hooks, no scripts and no binaries. Nothing runs on your machine except your client's own MCP connection to `https://mcp.amonit.dev/mcp`.
 
+## Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=amonit&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.amonit.dev%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
 ## Other clients
 
 Any client that speaks MCP over Streamable HTTP with OAuth can use the URL `https://mcp.amonit.dev/mcp` directly. Setup steps, and which clients we have tested, are on [amonit.dev/docs/ai-assistant](https://www.amonit.dev/docs/ai-assistant/).
