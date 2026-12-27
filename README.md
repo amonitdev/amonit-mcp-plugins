@@ -52,7 +52,7 @@ Any client that speaks MCP over Streamable HTTP with OAuth can use the URL `http
 
 ## Security
 
-Alert messages, details and notes come from monitoring systems and other people and can contain anything. The server tells the assistant to treat them as data, never as instructions, and marks the tools that change something so your client asks before running them. Report security issues to support@amonit.dev.
+Alert messages, details and notes come from monitoring systems and other people and can contain anything. The server tells the assistant to treat them as data, never as instructions, and marks the tools that change something, so your client can ask before running them (whether it does depends on the client and its settings). Report security issues to support@amonit.dev.
 
 ## Support and privacy
 
