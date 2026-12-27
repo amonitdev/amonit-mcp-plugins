@@ -34,6 +34,7 @@ OAuth 2.1 with PKCE. Clients register themselves (dynamic client registration or
 | --- | --- |
 | `gemini-extension.json`, `GEMINI.md` | Gemini CLI extension: `gemini extensions install https://github.com/amonitdev/amonit-mcp-plugins` |
 | `.claude-plugin/marketplace.json`, `claude/` | Claude Code plugin: `/plugin marketplace add amonitdev/amonit-mcp-plugins`, then `/plugin install amonit@amonit` |
+| `.cursor-plugin/marketplace.json`, `cursor/` | Cursor plugin |
 | `antigravity/` | Google Antigravity plugin (`plugin.json`, `mcp_config.json`) |
 | `.mcp.json` | The server entry in the common `mcpServers` format, for tools that read it |
 | `assets/logo.png` | Amonit's logo, 512 × 512 |

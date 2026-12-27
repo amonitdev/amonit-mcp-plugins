@@ -1,0 +1,17 @@
+{
+  "name": "amonit",
+  "owner": {
+    "name": "Amonit",
+    "email": "support@amonit.dev"
+  },
+  "metadata": {
+    "description": "Amonit's plugins: on-call alerting through Amonit's hosted MCP server"
+  },
+  "plugins": [
+    {
+      "name": "amonit",
+      "source": "cursor",
+      "description": "See who is on call, read open alerts, and acknowledge, resolve or add notes to them in Amonit, on-call alerting for small teams."
+    }
+  ]
+}

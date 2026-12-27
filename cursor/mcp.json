@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "amonit": {
+      "type": "http",
+      "url": "https://mcp.amonit.dev/mcp",
+      "placement": "server"
+    }
+  }
+}
