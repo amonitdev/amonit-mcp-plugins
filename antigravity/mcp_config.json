@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "amonit": {
+      "serverUrl": "https://mcp.amonit.dev/mcp"
+    }
+  }
+}

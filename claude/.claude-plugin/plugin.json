@@ -1,0 +1,25 @@
+{
+  "name": "amonit",
+  "displayName": "Amonit",
+  "version": "1.0.0",
+  "description": "See who is on call, read open alerts, and acknowledge, resolve or add notes to them in Amonit, on-call alerting for small dev and ops teams.",
+  "author": {
+    "name": "Amonit",
+    "url": "https://www.amonit.dev"
+  },
+  "homepage": "https://www.amonit.dev/docs/ai-assistant/",
+  "repository": "https://github.com/amonitdev/amonit-mcp-plugins",
+  "license": "MIT",
+  "keywords": [
+    "on-call",
+    "alerting",
+    "incident",
+    "escalation",
+    "monitoring"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://www.amonit.dev/docs/ai-assistant/",
+  "supportUrl": "https://www.amonit.dev/support/",
+  "privacyPolicyUrl": "https://www.amonit.dev/privacy/",
+  "termsOfServiceUrl": "https://www.amonit.dev/terms/"
+}

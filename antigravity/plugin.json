@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "amonit",
+  "displayName": "Amonit",
+  "version": "1.0.0",
+  "description": "See who is on call, read open alerts, and acknowledge, resolve or add notes to them in Amonit, on-call alerting for small dev and ops teams.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Who is on call for Backend right now, and until when?",
+    "Which alerts are open? Explain the newest one.",
+    "Acknowledge alert 42 and add a note that I am on it."
+  ],
+  "author": { "name": "Amonit", "email": "support@amonit.dev", "url": "https://www.amonit.dev" },
+  "homepage": "https://www.amonit.dev/docs/ai-assistant/",
+  "repository": "https://github.com/amonitdev/amonit-mcp-plugins",
+  "license": "MIT",
+  "keywords": ["amonit", "on-call", "alerting", "incidents", "escalation", "heartbeats"]
+}

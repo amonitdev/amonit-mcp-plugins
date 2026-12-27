@@ -1,0 +1,15 @@
+{
+  "name": "amonit",
+  "description": "Amonit's plugins for Claude Code: on-call alerting through Amonit's hosted MCP server",
+  "owner": {
+    "name": "Amonit",
+    "email": "support@amonit.dev"
+  },
+  "plugins": [
+    {
+      "name": "amonit",
+      "source": "./claude",
+      "description": "See who is on call, read open alerts, and acknowledge, resolve or add notes to them in Amonit, on-call alerting for small dev and ops teams."
+    }
+  ]
+}
