@@ -48,6 +48,10 @@ Any client that speaks MCP over Streamable HTTP with OAuth can use the URL `http
 
 Alert messages, details and notes come from monitoring systems and other people and can contain anything. The server tells the assistant to treat them as data, never as instructions, and marks the tools that change something so your client asks before running them. Report security issues to support@amonit.dev.
 
+## Support and privacy
+
+Support: support@amonit.dev · [Support page](https://www.amonit.dev/support/) · [Privacy policy](https://www.amonit.dev/privacy/) · [Terms](https://www.amonit.dev/terms/)
+
 ## Pricing
 
 Every team starts with a 30-day trial, no card required. A team of up to 5 people can then stay on the Free plan (20 phone calls in total); bigger teams or full calling cost $9 per user a month. Details: [amonit.dev/pricing](https://www.amonit.dev/pricing/).
