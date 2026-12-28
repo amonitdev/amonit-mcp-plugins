@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "amonit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "See who is on call, read open alerts, and acknowledge, resolve or add notes to them in Amonit, on-call alerting for small dev and ops teams.",
   "author": { "name": "Amonit", "url": "https://www.amonit.dev" },
   "homepage": "https://www.amonit.dev/docs/ai-assistant/",
