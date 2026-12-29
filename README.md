@@ -2,7 +2,7 @@
 
 Plugin and extension manifests that connect AI assistants to [Amonit](https://www.amonit.dev), on-call alerting for small dev and ops teams, through Amonit's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server at `https://mcp.amonit.dev/mcp`.
 
-This repository holds only configuration: manifests, a short instruction file for the assistant, and the logo. The Amonit service and its MCP server are closed source and hosted by Amonit in the EU (Hetzner, Germany).
+This repository holds only configuration: manifests, instructions and skills for the assistant, and the logo. The Amonit service and its MCP server are closed source and hosted by Amonit in the EU (Hetzner, Germany).
 
 ## What the assistant can do
 
@@ -35,7 +35,7 @@ OAuth 2.1 with PKCE. Clients register themselves (dynamic client registration or
 | `gemini-extension.json`, `GEMINI.md` | Gemini CLI extension: `gemini extensions install https://github.com/amonitdev/amonit-mcp-plugins` |
 | `.claude-plugin/marketplace.json`, `claude/` | Claude Code plugin: `/plugin marketplace add amonitdev/amonit-mcp-plugins`, then `/plugin install amonit@amonit` |
 | `.cursor-plugin/marketplace.json`, `cursor/` | Cursor plugin |
-| `copilot/` | GitHub Copilot plugin |
+| `copilot/` | GitHub Copilot plugin, with skills for triage, shift handover, incident notes and an Opsgenie migration check |
 | `antigravity/` | Google Antigravity plugin (`plugin.json`, `mcp_config.json`) |
 | `.mcp.json` | The server entry in the common `mcpServers` format, for tools that read it |
 | `assets/logo.png`, `assets/logo-400.png` | Amonit's logo, 512 × 512 and 400 × 400 |

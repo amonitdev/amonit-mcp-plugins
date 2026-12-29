@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "amonit",
-  "version": "1.0.1",
-  "description": "See who is on call, read open alerts, and acknowledge, resolve or add notes to them in Amonit, on-call alerting for small dev and ops teams.",
+  "version": "1.1.0",
+  "description": "On-call workflows for Amonit: triage open alerts, write a shift handover, keep incident notes and check a move from Opsgenie, with the hosted Amonit MCP server.",
   "author": { "name": "Amonit", "url": "https://www.amonit.dev" },
   "homepage": "https://www.amonit.dev/docs/ai-assistant/",
   "repository": "https://github.com/amonitdev/amonit-mcp-plugins",
